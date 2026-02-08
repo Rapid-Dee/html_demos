@@ -1,0 +1,48 @@
+body{
+    width:100%;
+    height: 95vh;
+    background: linear-gradient(#BF1A1A,#FF6C0C,#FFE08F,#060771);
+}
+
+.coin {
+  scale: 25%;
+  position: fixed;
+  width: 300px;   /* Viewport-width */
+  height: 300px;   /* Viewport-height */
+  margin: 2em auto;   /* Little margin */
+  background: transparent url('./coin.png') 0 0 no-repeat;   /* Our sprite as the viewport background */
+  animation: spin 0.5s steps(5) infinite, fall 4s linear infinite; /* The Animation */
+}
+.n1{
+    left: 0%;
+}
+.n2{
+    top:-50%;
+    left: 50%;
+    animation-delay: 0.4s;
+}
+.n3{
+    top:-50%;
+    left: 25%;
+    animation-delay: 1.5s;
+}
+.n4{
+    top:-50%;
+    left: 12%;
+    animation-delay: 3.6s;
+}
+.n5{
+    top:-50%;
+    left: 75%;
+    animation-delay: 3.3s;
+}
+
+/* Animation keyframes for the spin sprite */
+@keyframes spin {
+  0% { background-position: -75px -40px ;}
+  100% { background-position: -1995px -40px ; }
+}
+@keyframes fall {
+  0% { top:-50%;}
+  100% { top:100%; }
+}

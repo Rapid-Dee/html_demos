@@ -1,0 +1,108 @@
+.wrapper{
+    font-family: 'Courier New', Courier, monospace;
+    background-color: black;
+    color:white;
+    height: 100vh;
+    text-align: center;
+}
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+    background: radial-gradient(black, red);
+    color:white;
+    padding: 0px 15px;
+}
+.hd_A{
+background: radial-gradient(black, white);
+}
+.hd_B{
+background: radial-gradient(black, blue);
+}
+.logo{
+    width: 64px;
+    height: 64px;
+    background:linear-gradient(45deg,black,green);
+}
+.go_back{
+    padding: 10px;
+    display: flex;
+    justify-content: start;
+    gap: 20px;
+}
+.path_category{
+    padding: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+.path{
+    padding: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+button{
+    font-family: 'Courier New', Courier, monospace;
+    color:black;
+    background-color: white;
+    font-size: large;
+}
+.products{
+    display: flex;
+    flex-wrap: wrap;
+}
+a{
+    color:white;
+    text-decoration: none;
+}
+.product_block{
+    margin:8px;
+    display: flex;
+    flex-direction: column;
+    animation: 1s anim2;
+}
+.product_block:hover{
+    background-color: #111;
+    scale:120%;
+    animation: 1s anim1;
+}
+@keyframes anim1 {
+        from{
+            background-color: #000;
+            scale:100%;
+        }
+        to{
+            background-color: #111;
+            scale:120%;
+        }
+    }
+@keyframes anim2 {
+        from{
+            background-color: #111;
+            scale:120%;
+        }
+        to{
+            background-color: #000;
+            scale:100%;
+        }
+    }
+
+.product_block__img{
+    background:radial-gradient(white,black);
+    width: 256px;
+    height: 256px;
+    
+}
+.img_A{
+    background:radial-gradient(white,pink,orange,red,black);
+}
+.img_B{
+    background:radial-gradient(white,cyan,green,blue,black);
+}
+.product{
+    margin: 10px;
+    color:white;
+    text-align: start;
+}

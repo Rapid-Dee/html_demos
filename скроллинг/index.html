@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    /*==================*/
+    /*блок с параллаксом*/
+    /*==================*/
+	.parallax { /*блок*/
+
+        /*градиентный фон*/
+        background: linear-gradient(0deg,rgba(0, 0, 0, 1) 0%, rgba(87, 60, 100, 1) 50%, rgba(137, 221, 283, 1) 100%);
+        
+        /*высота страницы (viewport height, процент от высоты экрана вывода)*/
+        height: 97vh;
+
+        /*скролл влево-вправо*/
+        overflow-x: hidden;
+
+        /*вертикальный скроллинг*/
+        overflow-y: scroll;
+
+        /*размер перспективы*/
+        perspective: 100px;
+    }
+
+
+
+
+    /*===================*/
+    /*св-во для каждого эл*/
+    /*===================*/
+    .parallax__elem { /*общ. св-ва*/
+
+        /*позиция внутри дива*/
+        position: absolute;
+        
+        /*дефолт позиция - верхний левый угол*/
+        top: 0;
+        left: 0;
+
+        /*отступы*/
+        padding: 20vh 0;
+        
+        /*для текстов*/
+        color: #fff;
+    }
+
+
+
+
+    /*==================*/
+    /*блок с параллаксом*/
+    /*==================*/
+    
+    /*--------------------------*/
+    /*формат фиксированных эл-ов*/
+    /*--------------------------*/
+
+    /*.....................................*/
+    /* - расстояние от "камеры" проекии;*/
+    /*для изображений:*/
+    /* - позиция (тип указан в общ классе);*/
+    /* - размер, непрозрачность;*/
+    /*для текста:*/
+    /*ширина и высота блока*/
+    /*расположение текста и цвет фона*/
+    /*.....................................*/
+
+    .parallax__elem_flr { /*кирпичи*/
+
+        transform: translateZ(0);
+
+        top: 1650px;
+    }
+
+    .parallax__elem_sky { /*небо*/
+
+        transform: translateZ(-200px);
+
+        scale: 600%;
+        opacity: 20%;
+    }
+
+    .parallax__elem_sky2 { /*доп. небо*/
+
+        transform: translateZ(-150px);
+
+        top:900px;
+        left:300px;
+
+        scale: 600%;
+        opacity: 20%;
+    }
+
+    .parallax__elem_tree { /*дерево*/
+
+        transform: translateZ(-100px);
+
+        left:-800px;
+        top: 100px;
+
+        scale: 80%;
+    }
+
+    .parallax__elem_GM { /*заголовок внизу*/
+
+        transform: translateZ(30px);
+
+        top:2000px;
+
+        width:100%;
+        height:300px;
+
+        text-align:center;
+        background:#000;
+    }
+
+    .parallax__elem_p { /*текст внизу*/
+
+        transform: translateZ(30px);
+
+        top:2100px;
+
+        text-align:center;
+        width:100%;
+    }
+
+    .parallax__elem_EGAMIN { /*заголовок в начале*/
+
+        transform: translateZ(30px);
+
+        left:30%;
+
+        width:100%;
+        height:300px;
+    }
+
+
+
+
+    /*==========================*/
+    /*закреплённый объект сверху*/    
+    /*==========================*/
+    
+    /*--------------------------*/
+    /*формат фиксированных эл-ов*/
+    /*--------------------------*/
+
+    /*..........................*/
+    /* - тип позиции;*/
+    /* - позиция;*/
+    /* - размер, непрозрачность;*/
+    /*..........................*/
+
+    .elem_sun { /*солнце*/
+
+        position: fixed;
+
+        left:80%;
+        bottom:75%;
+
+        opacity: 20%;
+        scale:30%;
+    }
+
+    .elem_sun:hover{ /*солнце при наведении*/
+
+        position: fixed;
+
+        left:80%;
+        bottom:75%;
+
+        opacity: 100%;
+        scale:50%;
+    }
+
+    </style>
+</head>
+<body style="background: #000;">
+
+    <!--парралкас блок-->
+    <div class="parallax">
+    
+        <!--картинки-->
+        <img class="parallax__elem parallax__elem_sky" src="./sky2.png">
+        <img class="parallax__elem parallax__elem_sky2" src="./sky2.png">
+
+        <img class="parallax__elem parallax__elem_tree" src="./tree.png">
+    
+        <img class="parallax__elem parallax__elem_flr" src="./floor.png">
+	
+        <!--текст-->
+        <h1 class="parallax__elem parallax__elem_EGAMIN">ENGINEER GAMING</h1>
+	
+        <h1 class="parallax__elem parallax__elem_GM">GAME OVER</h1>
+        <h1 class="parallax__elem parallax__elem_p">Princess in another castle!</h1>
+
+    </div>
+
+
+    <!--объект вне параллакса-->
+    <a href="https://duckduckgo.com/?t=ffab&q=sun&ia=images&iax=images"><img class="elem_sun" src="./sun.jpg"></a>
+    
+</body>
+</html>
